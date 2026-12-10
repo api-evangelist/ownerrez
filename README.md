@@ -72,7 +72,7 @@ OwnerRez is vacation-rental and short-term-rental property management software f
 
 Everything profiled for OwnerRez is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ownerrez/](https://apis.io/providers/ownerrez/)** — or go straight to one of the APIs or properties below.
 
-### APIs (23)
+### APIs (29)
 
 - [OwnerRez Bookings API](https://apis.io/apis/ownerrez/ownerrez-bookings-api/) — Reservations against a property, including dates, guest, and charges.
 - [OwnerRez Deposits API](https://apis.io/apis/ownerrez/ownerrez-deposits-api/) — Security and damage deposits.
@@ -94,6 +94,12 @@ Everything profiled for OwnerRez is published on APIs.io rather than in this rep
 - [OwnerRez TagDefinitions API](https://apis.io/apis/ownerrez/ownerrez-tagdefinitions-api/) — Definitions of tags.
 - [OwnerRez Tags API](https://apis.io/apis/ownerrez/ownerrez-tags-api/) — Tag values applied to records.
 - [OwnerRez Users API](https://apis.io/apis/ownerrez/ownerrez-users-api/) — The authenticated user context.
+- [OwnerRez Agreements API](https://apis.io/apis/ownerrez/ownerrez-agreements-api/) — Fetch rental agreements. Read-only. Each property's rules name the agreement its bookings from each source sign.
+- [OwnerRez Calendar API](https://apis.io/apis/ownerrez/ownerrez-calendar-api/) — Fetch per-night rates, rules, and availability for properties.
+- [OwnerRez Contacts API](https://apis.io/apis/ownerrez/ownerrez-contacts-api/) — Fetch and manage contacts, including guests, owners, vendors and linked channel identities.
+- [OwnerRez Listing Sites API](https://apis.io/apis/ownerrez/ownerrez-listingsites-api/) — Fetch listing sites (system and user-defined). Read-only.
+- [OwnerRez OAuth API](https://apis.io/apis/ownerrez/ownerrez-oauth-api/) — Issue, refresh and revoke access tokens for an OAuth app. These endpoints authenticate the app with its client credentials, not a user account.
+- [OwnerRez Threads API](https://apis.io/apis/ownerrez/ownerrez-threads-api/) — Fetch conversation threads.
 - [OwnerRez Field Definitions API](https://apis.io/apis/ownerrez/ownerrez-field-definitions-api/) — Definitions of custom fields.
 - [OwnerRez Property Search API](https://apis.io/apis/ownerrez/ownerrez-property-search-api/) — Availability and criteria search across properties.
 - [OwnerRez Webhook Subscriptions API](https://apis.io/apis/ownerrez/ownerrez-webhook-subscriptions-api/) — Outbound webhook subscriptions and their event categories.
@@ -106,7 +112,31 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ownerrez Agentic Access](https://apis.io/agentic-access/ownerrez/ownerrez-agentic-access/)
+- [OwnerRez Agentic Access](https://apis.io/agentic-access/ownerrez/ownerrez-agentic-access/)
+
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [BookingEditModelPatch](https://apis.io/schemas/ownerrez/ownerrez-booking-edit-model-patch/)
+- [DiscountViewModelPatch](https://apis.io/schemas/ownerrez/ownerrez-discount-view-model-patch/)
+- [FieldDefinitionInput](https://apis.io/schemas/ownerrez/ownerrez-field-definition-input/)
+- [PropertyViewModel](https://apis.io/schemas/ownerrez/ownerrez-property-view-model/)
+- [QuoteEditModelPatch](https://apis.io/schemas/ownerrez/ownerrez-quote-edit-model-patch/)
+- [QuoteInput](https://apis.io/schemas/ownerrez/ownerrez-quote-input/)
+- [SpotRateInput](https://apis.io/schemas/ownerrez/ownerrez-spot-rate-input/)
+- [SurchargeInput](https://apis.io/schemas/ownerrez/ownerrez-surcharge-input/)
+- [SurchargeViewModel](https://apis.io/schemas/ownerrez/ownerrez-surcharge-view-model/)
+- [SurchargeViewModelPatch](https://apis.io/schemas/ownerrez/ownerrez-surcharge-view-model-patch/)
+- [TagDefinitionInput](https://apis.io/schemas/ownerrez/ownerrez-tag-definition-input/)
+- [TagInput](https://apis.io/schemas/ownerrez/ownerrez-tag-input/)
+- [WebhookSubscriptionInput](https://apis.io/schemas/ownerrez/ownerrez-webhook-subscription-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ownerrez Context](https://apis.io/jsonld/ownerrez/ownerrez-context/)
 
 #### Collections (23)
 
@@ -136,36 +166,42 @@ Postman and Open Collection request collections.
 - [OwnerRez API v2 Bookings Users API](https://apis.io/collections/ownerrez/open-ownerrez-users-api/)
 - [OwnerRez API v2 Bookings WebhookSubscriptions API](https://apis.io/collections/ownerrez/open-ownerrez-webhooksubscriptions-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OwnerRez API Rules](https://apis.io/rules/ownerrez/ownerrez-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ownerrez Authentication](https://apis.io/security/ownerrez/ownerrez-authentication/)
-- [Ownerrez Domain Security](https://apis.io/security/ownerrez/ownerrez-domain-security/)
+- [OwnerRez Authentication](https://apis.io/security/ownerrez/ownerrez-authentication/)
+- [OwnerRez Domain Security](https://apis.io/security/ownerrez/ownerrez-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Ownerrez Scopes](https://apis.io/scopes/ownerrez/ownerrez-scopes/)
+- [OwnerRez Scopes](https://apis.io/scopes/ownerrez/ownerrez-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ownerrez Plans Pricing](https://apis.io/plans/ownerrez/ownerrez-plans-pricing/)
+- [OwnerRez Plans Pricing](https://apis.io/plans/ownerrez/ownerrez-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ownerrez Rate Limits](https://apis.io/rate-limits/ownerrez/ownerrez-rate-limits/)
+- [OwnerRez Rate Limits](https://apis.io/rate-limits/ownerrez/ownerrez-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ownerrez Finops](https://apis.io/finops/ownerrez/ownerrez-finops/)
+- [OwnerRez Finops](https://apis.io/finops/ownerrez/ownerrez-finops/)
 
 ## Where to find this API
 
@@ -173,23 +209,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ownerrez.com)
 - [Documentation](https://api.ownerrez.com/help/v2)
+- [Pricing](https://www.ownerrez.com/pricing)
+- [Support](https://www.ownerrez.com/support)
 - [Blog](https://www.ownerrez.com/blog)
+- [Terms of service](https://www.ownerrez.com/forums/general-help/terms-and-conditions)
+- [Privacy policy](https://www.ownerrez.com/support/articles/privacy-security-privacy-policy)
 - [GitHub](https://github.com/ownerrez)
+- [Status](https://status.ownerrez.com/)
 
 ## API Evangelist rating
 
-**Kin Score 28.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 52.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 56.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 30.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -199,7 +240,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -212,8 +253,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ownerrez/](https://apis.io/providers/ownerrez/).
 
