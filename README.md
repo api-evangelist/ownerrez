@@ -74,7 +74,6 @@ Everything profiled for OwnerRez is published on APIs.io rather than in this rep
 
 ### APIs (29)
 
-- [OwnerRez Bookings API](https://apis.io/apis/ownerrez/ownerrez-bookings-api/) — Reservations against a property, including dates, guest, and charges.
 - [OwnerRez Deposits API](https://apis.io/apis/ownerrez/ownerrez-deposits-api/) — Security and damage deposits.
 - [OwnerRez Discounts API](https://apis.io/apis/ownerrez/ownerrez-discounts-api/) — Discount rules.
 - [OwnerRez Fees API](https://apis.io/apis/ownerrez/ownerrez-fees-api/) — Fees applied to bookings and quotes.
@@ -100,6 +99,7 @@ Everything profiled for OwnerRez is published on APIs.io rather than in this rep
 - [OwnerRez Listing Sites API](https://apis.io/apis/ownerrez/ownerrez-listingsites-api/) — Fetch listing sites (system and user-defined). Read-only.
 - [OwnerRez OAuth API](https://apis.io/apis/ownerrez/ownerrez-oauth-api/) — Issue, refresh and revoke access tokens for an OAuth app. These endpoints authenticate the app with its client credentials, not a user account.
 - [OwnerRez Threads API](https://apis.io/apis/ownerrez/ownerrez-threads-api/) — Fetch conversation threads.
+- [OwnerRez Bookings API](https://apis.io/apis/ownerrez/ownerrez-bookings-api/) — Reservations against a property, including dates, guest, and charges.
 - [OwnerRez Field Definitions API](https://apis.io/apis/ownerrez/ownerrez-field-definitions-api/) — Definitions of custom fields.
 - [OwnerRez Property Search API](https://apis.io/apis/ownerrez/ownerrez-property-search-api/) — Availability and criteria search across properties.
 - [OwnerRez Webhook Subscriptions API](https://apis.io/apis/ownerrez/ownerrez-webhook-subscriptions-api/) — Outbound webhook subscriptions and their event categories.
@@ -114,23 +114,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [OwnerRez Agentic Access](https://apis.io/agentic-access/ownerrez/ownerrez-agentic-access/)
 
-#### JSON Schema (13)
+#### JSON Schema (32)
 
 The data models the API reads and writes.
 
 - [BookingEditModelPatch](https://apis.io/schemas/ownerrez/ownerrez-booking-edit-model-patch/)
+- [CalendarPropertyModel](https://apis.io/schemas/ownerrez/ownerrez-calendar-property-model/)
+- [Contact](https://apis.io/schemas/ownerrez/ownerrez-contact/)
+- [ContactPatch](https://apis.io/schemas/ownerrez/ownerrez-contact-patch/)
+- [ContactThreadViewModel](https://apis.io/schemas/ownerrez/ownerrez-contact-thread-view-model/)
 - [DiscountViewModelPatch](https://apis.io/schemas/ownerrez/ownerrez-discount-view-model-patch/)
 - [FieldDefinitionInput](https://apis.io/schemas/ownerrez/ownerrez-field-definition-input/)
+- [ListingSiteViewModel](https://apis.io/schemas/ownerrez/ownerrez-listing-site-view-model/)
+- [PageableEnumerableOfContact](https://apis.io/schemas/ownerrez/ownerrez-pageable-enumerable-of-contact/)
+- [PageableEnumerableOfContactThreadViewModel](https://apis.io/schemas/ownerrez/ownerrez-pageable-enumerable-of-contact-thread-view-model/)
+- [PageableEnumerableOfRefundViewModel](https://apis.io/schemas/ownerrez/ownerrez-pageable-enumerable-of-refund-view-model/)
+- [PageableEnumerableOfReviewViewModel](https://apis.io/schemas/ownerrez/ownerrez-pageable-enumerable-of-review-view-model/)
+- [PageableListOfAgreementViewModel](https://apis.io/schemas/ownerrez/ownerrez-pageable-list-of-agreement-view-model/)
+- [PageableListOfCalendarPropertyModel](https://apis.io/schemas/ownerrez/ownerrez-pageable-list-of-calendar-property-model/)
+- [PageableListOfListingSiteViewModel](https://apis.io/schemas/ownerrez/ownerrez-pageable-list-of-listing-site-view-model/)
+- [PageableListOfPropertySearchViewModel](https://apis.io/schemas/ownerrez/ownerrez-pageable-list-of-property-search-view-model/)
+- [PageableListOfPropertyViewModel](https://apis.io/schemas/ownerrez/ownerrez-pageable-list-of-property-view-model/)
+- [PageableListOfTeamUserModel](https://apis.io/schemas/ownerrez/ownerrez-pageable-list-of-team-user-model/)
 - [PropertyViewModel](https://apis.io/schemas/ownerrez/ownerrez-property-view-model/)
 - [QuoteEditModelPatch](https://apis.io/schemas/ownerrez/ownerrez-quote-edit-model-patch/)
 - [QuoteInput](https://apis.io/schemas/ownerrez/ownerrez-quote-input/)
+- [RefundViewModel](https://apis.io/schemas/ownerrez/ownerrez-refund-view-model/)
+- [ReviewViewModel](https://apis.io/schemas/ownerrez/ownerrez-review-view-model/)
 - [SpotRateInput](https://apis.io/schemas/ownerrez/ownerrez-spot-rate-input/)
 - [SurchargeInput](https://apis.io/schemas/ownerrez/ownerrez-surcharge-input/)
-- [SurchargeViewModel](https://apis.io/schemas/ownerrez/ownerrez-surcharge-view-model/)
-- [SurchargeViewModelPatch](https://apis.io/schemas/ownerrez/ownerrez-surcharge-view-model-patch/)
-- [TagDefinitionInput](https://apis.io/schemas/ownerrez/ownerrez-tag-definition-input/)
-- [TagInput](https://apis.io/schemas/ownerrez/ownerrez-tag-input/)
-- [WebhookSubscriptionInput](https://apis.io/schemas/ownerrez/ownerrez-webhook-subscription-input/)
+- …and 7 more published on APIs.io
 
 #### JSON-LD (1)
 
